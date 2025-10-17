@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+:root {
+    --primary: #ff6f61;
+    --secondary: #343a40;
+    --Accent: #f8f9fa;
+    --text: #212529;
+    --hover: #ff3b2e;
+}
+
+
+/* ----------------------------------nav-bar----------------------------- */
+
+
+.cust-nav {
+    height: 60px;
+}
+
+.navbar-brand {
+    color: var(--primary);
+    font-size: 1.5rem;
+}
+
+.nav-link:hover {
+    color: var(--hover);
+}
+
+.nav-link a {
+    color: var(--text);
+    cursor: pointer;
+}
+
+
+.cust-btn {
+    background-color: var(--primary);
+    color: var(--Accent);
+    border: none;
+    outline: none;
+}
+
+.cust-btn:hover {
+    background-color: var(--primary);
+    color: var(--Accent);
+}
+
+
+.contact-section {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.contact-form {
+    width: 50%;
+}
+
+.contact-form input,
+textarea {
+    width: 90%;
+    margin-bottom: 10px;
+    padding: 10px 10px;
+    border-radius: 10px;
+    border: 1px solid var(--hover);
+}
+
+.contact-form input,
+textarea:active {
+    border-color: #ff3b2e;
+    outline: none;
+}
+
+textarea:focus {
+    border-color: #ff3b2e;
+    outline: none;
+}
+
+.contact-form button {
+    background-color: var(--primary);
+    outline: none;
+    border: none;
+    padding: 10px 40px;
+}
+
+.contact-form button:hover {
+    background-color: var(--hover);
+}
+
+
+.contact-map {
+    width: 50%;
+}
+
+
+
+
+footer {
+    width: 100%;
+    background-color: var(--primary);
+    color: var(--Accent);
+    padding-top: 20px;
+    padding-bottom: 10px;
+    margin-top: 50px;
+}
